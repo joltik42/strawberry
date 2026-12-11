@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+
+<head>
+	<link rel="stylesheet" href="style.css" />
+	<style>
+		body {
+			background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUbqlcz-mzCNbf1eumFr7qvDVCozPrKMU0LZxhIGTEl4r6aGJ7WwxMGpc:https://i.pinimg.com/736x/87/a7/5b/87a75b500bd683345d40ced38e0e6f69.jpg&s=10');
+			background-size: cover;
+		}
+	</style>
+</head>
+
+<body>
+	<h1 style="font-family: 'Roboto', sans-serif; ">10 Strawberry Lane</h1>
+	<h2>A magical place &#128512; </h2>
+	<a style="font-size:20px" href="https://www.youtube.com/watch?v=aU0iLo1E3HQ&list=RDaU0iLo1E3HQ&start_radio=1">Here</a>
+	<p></p>
+	<button style="color:#FFD6E5; background-color:#FF002F;"id="strawberry">Click for a surprise!</button>
+	<script src="script.js"></script>
+	<img src="https://static.vecteezy.com/system/resources/previews/051/679/529/non_2x/sliced-red-strawberry-fruit-on-transparent-background-free-png.png" width="500" height="500">
+</body>
+
+</html>
