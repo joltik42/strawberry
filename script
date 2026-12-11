@@ -1,0 +1,8 @@
+
+document.getElementById('strawberry').addEventListener('click', () => {
+	setTimeout(strawberry,10000)
+});
+
+function strawberry() {
+  alert("haha u thought it was broken");
+}
